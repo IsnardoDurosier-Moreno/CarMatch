@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 package api;
 
 import api.dto.RecommendationRequest;
@@ -54,3 +55,10 @@ public class RecommendationController {
                 .build();
     }
 }
+=======
+package api;
+
+public class RecommendationController {
+    
+}
+>>>>>>> 633bf677739c510a4736b9d6e98f54819d156d8a

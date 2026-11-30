@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 package config;
 
 import filter.CarFilter;
@@ -35,3 +36,10 @@ public class AppConfig {
         return new DatabaseConfig(settings).getDataSource();
     }
 }
+=======
+package config;
+
+public class AppConfig {
+    
+}
+>>>>>>> 633bf677739c510a4736b9d6e98f54819d156d8a

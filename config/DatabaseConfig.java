@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 package config;
 
 import java.io.PrintWriter;
@@ -66,3 +67,10 @@ public class DatabaseConfig {
         @Override public boolean isWrapperFor(Class<?> iface) { return false; }
     }
 }
+=======
+package config;
+
+public class DatabaseConfig {
+    
+}
+>>>>>>> 633bf677739c510a4736b9d6e98f54819d156d8a

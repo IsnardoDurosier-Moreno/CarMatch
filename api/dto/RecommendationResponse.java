@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 package api.dto;
 
 import model.BodyStyle;
@@ -102,3 +103,10 @@ public class RecommendationResponse {
         }
     }
 }
+=======
+package api.dto;
+
+public class RecommendationResponse {
+    
+}
+>>>>>>> 633bf677739c510a4736b9d6e98f54819d156d8a

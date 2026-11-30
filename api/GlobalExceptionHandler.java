@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 package api;
 
 import org.springframework.http.HttpStatus;
@@ -19,3 +20,10 @@ public class GlobalExceptionHandler {
                 .body(Map.of("error", "Validation failed", "details", errors));
     }
 }
+=======
+package api;
+
+public class GlobalExceptionHandler {
+    
+}
+>>>>>>> 633bf677739c510a4736b9d6e98f54819d156d8a
